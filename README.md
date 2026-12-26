@@ -1,7 +1,6 @@
 # @trysac/whats-new-widget
 
 [![CI](https://github.com/Trysac/u283-whats-new-widget/workflows/CI/badge.svg)](https://github.com/Trysac/u283-whats-new-widget/actions)
-[![npm version](https://badge.fury.io/js/@trysac%2Fwhats-new-widget.svg)](https://badge.fury.io/js/@trysac%2Fwhats-new-widget)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 Framework-free core for an embeddable "what's new" widget: validated changelog entries, unread counts from a stored last-seen ID, and escaped accessible HTML. Works in browsers and Node.js; the host page mounts the returned string.
